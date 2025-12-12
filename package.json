@@ -1,0 +1,27 @@
+{
+  "name": "thinka-clone",
+  "version": "0.1.0",
+  "description": "AI-powered educational learning platform - a Thinka clone built step by step",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "docker-compose up",
+    "dev:down": "docker-compose down",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev",
+    "install-all": "npm install && npm install -w backend && npm install -w frontend"
+  },
+  "keywords": [
+    "education",
+    "ai",
+    "learning",
+    "practice",
+    "questions",
+    "auto-marking"
+  ],
+  "author": "",
+  "license": "MIT"
+}
